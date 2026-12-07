@@ -1,0 +1,5 @@
+# Keep accepted input hashes valid on clones with automatic line conversion.
+data/** -text
+data/*.csv whitespace=cr-at-eol
+scripts/*.py -text
+reference/*.pdf -text

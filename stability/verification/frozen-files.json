@@ -1,0 +1,7 @@
+{
+  "status": "ORACLE_AND_TESTS_COPIED_BYTE_FOR_BYTE",
+  "files": {
+    "weighted_oracle.py": "f95e898640ceb90fb70f5fcc0e601fdd2475dc976ee58cdf858ab1d67a0b3bf6",
+    "test_weighted_oracle.py": "6df315a3b4998c10242f956f493335f9042411ec3c2a184d541f466ad51cbcc0"
+  }
+}

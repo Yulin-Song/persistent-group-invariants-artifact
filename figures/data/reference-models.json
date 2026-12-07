@@ -1,0 +1,192 @@
+{
+  "probes": [
+    {
+      "Q": "C2",
+      "order": 2,
+      "exponent": 2,
+      "reference_orders": {
+        "wedge-cycles-24-sphere-12": 4,
+        "klein-bottle-14": 4,
+        "projective-plane-wedge-circle-14": 4,
+        "moore-3-wedge-circle-58": 2
+      }
+    },
+    {
+      "Q": "C3",
+      "order": 3,
+      "exponent": 3,
+      "reference_orders": {
+        "wedge-cycles-24-sphere-12": 9,
+        "klein-bottle-14": 3,
+        "projective-plane-wedge-circle-14": 3,
+        "moore-3-wedge-circle-58": 9
+      }
+    },
+    {
+      "Q": "C4",
+      "order": 4,
+      "exponent": 4,
+      "reference_orders": {
+        "wedge-cycles-24-sphere-12": 16,
+        "klein-bottle-14": 8,
+        "projective-plane-wedge-circle-14": 8,
+        "moore-3-wedge-circle-58": 4
+      }
+    },
+    {
+      "Q": "C8",
+      "order": 8,
+      "exponent": 8,
+      "reference_orders": {
+        "wedge-cycles-24-sphere-12": 64,
+        "klein-bottle-14": 16,
+        "projective-plane-wedge-circle-14": 16,
+        "moore-3-wedge-circle-58": 8
+      }
+    },
+    {
+      "Q": "C9",
+      "order": 9,
+      "exponent": 9,
+      "reference_orders": {
+        "wedge-cycles-24-sphere-12": 81,
+        "klein-bottle-14": 9,
+        "projective-plane-wedge-circle-14": 9,
+        "moore-3-wedge-circle-58": 27
+      }
+    },
+    {
+      "Q": "S3",
+      "order": 6,
+      "exponent": 6,
+      "reference_orders": {
+        "wedge-cycles-24-sphere-12": 972,
+        "klein-bottle-14": 36,
+        "projective-plane-wedge-circle-14": 108,
+        "moore-3-wedge-circle-58": 54
+      }
+    },
+    {
+      "Q": "D8",
+      "order": 8,
+      "exponent": 4,
+      "reference_orders": {
+        "wedge-cycles-24-sphere-12": 32,
+        "klein-bottle-14": 16,
+        "projective-plane-wedge-circle-14": 16,
+        "moore-3-wedge-circle-58": 4
+      }
+    },
+    {
+      "Q": "D16",
+      "order": 16,
+      "exponent": 8,
+      "reference_orders": {
+        "wedge-cycles-24-sphere-12": 1024,
+        "klein-bottle-14": 64,
+        "projective-plane-wedge-circle-14": 128,
+        "moore-3-wedge-circle-58": 8
+      }
+    },
+    {
+      "Q": "D18",
+      "order": 18,
+      "exponent": 18,
+      "reference_orders": {
+        "wedge-cycles-24-sphere-12": 236196,
+        "klein-bottle-14": 324,
+        "projective-plane-wedge-circle-14": 2916,
+        "moore-3-wedge-circle-58": 162
+      }
+    },
+    {
+      "Q": "Q8",
+      "order": 8,
+      "exponent": 4,
+      "reference_orders": {
+        "wedge-cycles-24-sphere-12": 32,
+        "klein-bottle-14": 16,
+        "projective-plane-wedge-circle-14": 8,
+        "moore-3-wedge-circle-58": 4
+      }
+    },
+    {
+      "Q": "Dic3",
+      "order": 12,
+      "exponent": 12,
+      "reference_orders": {
+        "wedge-cycles-24-sphere-12": 3888,
+        "klein-bottle-14": 72,
+        "projective-plane-wedge-circle-14": 24,
+        "moore-3-wedge-circle-58": 108
+      }
+    },
+    {
+      "Q": "Q16",
+      "order": 16,
+      "exponent": 8,
+      "reference_orders": {
+        "wedge-cycles-24-sphere-12": 1024,
+        "klein-bottle-14": 64,
+        "projective-plane-wedge-circle-14": 16,
+        "moore-3-wedge-circle-58": 8
+      }
+    },
+    {
+      "Q": "S4",
+      "order": 24,
+      "exponent": 12,
+      "reference_orders": {
+        "wedge-cycles-24-sphere-12": 8153726976,
+        "klein-bottle-14": 144,
+        "projective-plane-wedge-circle-14": 27648,
+        "moore-3-wedge-circle-58": 110592
+      }
+    },
+    {
+      "Q": "A4",
+      "order": 12,
+      "exponent": 6,
+      "reference_orders": {
+        "wedge-cycles-24-sphere-12": 9216,
+        "klein-bottle-14": 12,
+        "projective-plane-wedge-circle-14": 48,
+        "moore-3-wedge-circle-58": 1152
+      }
+    },
+    {
+      "Q": "A5",
+      "order": 60,
+      "exponent": 30,
+      "reference_orders": {
+        "wedge-cycles-24-sphere-12": 4738381338321616896000000000000000000000000,
+        "klein-bottle-14": 900,
+        "projective-plane-wedge-circle-14": 11664000000,
+        "moore-3-wedge-circle-58": 806215680000000
+      }
+    },
+    {
+      "Q": "H27",
+      "order": 27,
+      "exponent": 3,
+      "reference_orders": {
+        "wedge-cycles-24-sphere-12": 27,
+        "klein-bottle-14": 3,
+        "projective-plane-wedge-circle-14": 3,
+        "moore-3-wedge-circle-58": 27
+      }
+    },
+    {
+      "Q": "Mod27",
+      "order": 27,
+      "exponent": 9,
+      "reference_orders": {
+        "wedge-cycles-24-sphere-12": 243,
+        "klein-bottle-14": 9,
+        "projective-plane-wedge-circle-14": 9,
+        "moore-3-wedge-circle-58": 81
+      }
+    }
+  ],
+  "models": "All-Hom evaluation pair sets declared in content/03-models.tex; orders do not identify isomorphism types."
+}

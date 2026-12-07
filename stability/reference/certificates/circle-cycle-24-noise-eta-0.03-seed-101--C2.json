@@ -1,0 +1,145 @@
+{
+  "schema_version": 2,
+  "object": "weighted_mu_Q",
+  "prime_basis": [
+    2,
+    3,
+    5
+  ],
+  "distance2": 106869209944,
+  "clean_total": {
+    "prime_exponents": [
+      1,
+      0,
+      0
+    ]
+  },
+  "clean_bars": [
+    {
+      "birth": 500000000000,
+      "death": 4000000000000,
+      "multiplicity": {
+        "prime_exponents": [
+          1,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "noisy_bars": [
+    {
+      "birth": 553434604972,
+      "death": 4008545374210,
+      "multiplicity": {
+        "prime_exponents": [
+          1,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "candidate_count": 4,
+  "previous_candidate2": 0,
+  "previous_failure": {
+    "kind": "lower_bound_cut",
+    "epsilon2": 0,
+    "vertices": [
+      "C:0"
+    ],
+    "lower_entering": {
+      "prime_exponents": [
+        1,
+        0,
+        0
+      ]
+    },
+    "upper_leaving": 0,
+    "deficit": {
+      "prime_exponents": [
+        1,
+        0,
+        0
+      ]
+    },
+    "required_superflow": {
+      "prime_exponents": [
+        2,
+        0,
+        0
+      ]
+    },
+    "achieved_superflow": {
+      "prime_exponents": [
+        1,
+        0,
+        0
+      ]
+    }
+  },
+  "matches": [
+    {
+      "clean_index": 0,
+      "noisy_index": 0,
+      "multiplicity": {
+        "prime_exponents": [
+          1,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "clean_diagonal": [
+    {
+      "prime_exponents": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "noisy_diagonal": [
+    {
+      "prime_exponents": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "circulation": {
+    "source_to_clean": [
+      {
+        "prime_exponents": [
+          1,
+          0,
+          0
+        ]
+      }
+    ],
+    "noisy_to_sink": [
+      {
+        "prime_exponents": [
+          1,
+          0,
+          0
+        ]
+      }
+    ],
+    "sink_to_source": {
+      "prime_exponents": [
+        1,
+        0,
+        0
+      ]
+    }
+  },
+  "flow_statistics": {
+    "augmentations": 2,
+    "bfs_rounds": 1
+  },
+  "units": "distance2 / 2 original physical distance ticks",
+  "weights": "exact logarithmic capacities, no truncation"
+}

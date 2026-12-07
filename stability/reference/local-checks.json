@@ -1,0 +1,10 @@
+{
+  "reference_hashes": {
+    "weighted-inputs.json": "ea91f22e110b6ce6611a0f66778429531e1d78a56b332c130d2b9cf0b088e928",
+    "results.json": "047a09db1883d29161fa12d531addd4242a8b117b5adb954db4af7786eb12e09",
+    "weighted-stability.csv": "af04b2f8d37610539d94ef49924b395ffb7fef9639653f9e27ad5f258feb6c65"
+  },
+  "comparison_count": 48,
+  "unique_weighted_barcodes": 72,
+  "meaning": "Input/reference bindings within this anonymous package; matching/minimality checks are executable."
+}

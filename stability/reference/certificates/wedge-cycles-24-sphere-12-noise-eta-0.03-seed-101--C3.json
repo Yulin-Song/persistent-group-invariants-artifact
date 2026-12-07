@@ -1,0 +1,282 @@
+{
+  "schema_version": 2,
+  "object": "weighted_mu_Q",
+  "prime_basis": [
+    2,
+    3,
+    5
+  ],
+  "distance2": 141044011250,
+  "clean_total": {
+    "prime_exponents": [
+      0,
+      2,
+      0
+    ]
+  },
+  "clean_bars": [
+    {
+      "birth": 500000000000,
+      "death": 4000000000000,
+      "multiplicity": {
+        "prime_exponents": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "birth": 750000000000,
+      "death": 6000000000000,
+      "multiplicity": {
+        "prime_exponents": [
+          0,
+          1,
+          0
+        ]
+      }
+    }
+  ],
+  "noisy_bars": [
+    {
+      "birth": 531312279240,
+      "death": 4009543054863,
+      "multiplicity": {
+        "prime_exponents": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "birth": 820522005625,
+      "death": 6011424351442,
+      "multiplicity": {
+        "prime_exponents": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "birth": 975530592894,
+      "death": 976497746202,
+      "multiplicity": {
+        "prime_exponents": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "birth": 997013908393,
+      "death": 1025975945681,
+      "multiplicity": {
+        "prime_exponents": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "birth": 1005006086540,
+      "death": 1075642063946,
+      "multiplicity": {
+        "prime_exponents": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "birth": 1019611632499,
+      "death": 1048268116590,
+      "multiplicity": {
+        "prime_exponents": [
+          0,
+          1,
+          0
+        ]
+      }
+    }
+  ],
+  "candidate_count": 21,
+  "previous_candidate2": 70635977406,
+  "previous_failure": {
+    "kind": "lower_bound_cut",
+    "epsilon2": 70635977406,
+    "vertices": [
+      "C:1"
+    ],
+    "lower_entering": {
+      "prime_exponents": [
+        0,
+        1,
+        0
+      ]
+    },
+    "upper_leaving": 0,
+    "deficit": {
+      "prime_exponents": [
+        0,
+        1,
+        0
+      ]
+    },
+    "required_superflow": {
+      "prime_exponents": [
+        0,
+        4,
+        0
+      ]
+    },
+    "achieved_superflow": {
+      "prime_exponents": [
+        0,
+        3,
+        0
+      ]
+    }
+  },
+  "matches": [
+    {
+      "clean_index": 0,
+      "noisy_index": 0,
+      "multiplicity": {
+        "prime_exponents": [
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "clean_index": 1,
+      "noisy_index": 1,
+      "multiplicity": {
+        "prime_exponents": [
+          0,
+          1,
+          0
+        ]
+      }
+    }
+  ],
+  "clean_diagonal": [
+    {
+      "prime_exponents": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "prime_exponents": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "noisy_diagonal": [
+    {
+      "prime_exponents": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "prime_exponents": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "prime_exponents": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "prime_exponents": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "prime_exponents": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "prime_exponents": [
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "circulation": {
+    "source_to_clean": [
+      {
+        "prime_exponents": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "prime_exponents": [
+          0,
+          1,
+          0
+        ]
+      }
+    ],
+    "noisy_to_sink": [
+      {
+        "prime_exponents": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "prime_exponents": [
+          0,
+          1,
+          0
+        ]
+      },
+      0,
+      0,
+      0,
+      0
+    ],
+    "sink_to_source": {
+      "prime_exponents": [
+        0,
+        2,
+        0
+      ]
+    }
+  },
+  "flow_statistics": {
+    "augmentations": 3,
+    "bfs_rounds": 1
+  },
+  "units": "distance2 / 2 original physical distance ticks",
+  "weights": "exact logarithmic capacities, no truncation"
+}

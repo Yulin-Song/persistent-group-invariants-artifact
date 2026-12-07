@@ -1,0 +1,363 @@
+{
+  "schema_version": 2,
+  "object": "weighted_mu_Q",
+  "prime_basis": [
+    2,
+    3,
+    5
+  ],
+  "distance2": 46779247272,
+  "clean_total": {
+    "prime_exponents": [
+      2,
+      5,
+      0
+    ]
+  },
+  "clean_bars": [
+    {
+      "birth": 500000000000,
+      "death": 4000000000000,
+      "multiplicity": {
+        "prime_exponents": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "birth": 750000000000,
+      "death": 4000000000000,
+      "multiplicity": {
+        "prime_exponents": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "birth": 750000000000,
+      "death": 6000000000000,
+      "multiplicity": {
+        "prime_exponents": [
+          1,
+          1,
+          0
+        ]
+      }
+    }
+  ],
+  "noisy_bars": [
+    {
+      "birth": 510437425989,
+      "death": 4002953818784,
+      "multiplicity": {
+        "prime_exponents": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "birth": 773389623636,
+      "death": 4002953818784,
+      "multiplicity": {
+        "prime_exponents": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "birth": 773389623636,
+      "death": 6001523211415,
+      "multiplicity": {
+        "prime_exponents": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "birth": 998953664397,
+      "death": 1008616668776,
+      "multiplicity": {
+        "prime_exponents": [
+          1,
+          12,
+          0
+        ]
+      }
+    },
+    {
+      "birth": 1001217063503,
+      "death": 1008616668776,
+      "multiplicity": {
+        "prime_exponents": [
+          0,
+          20,
+          0
+        ]
+      }
+    },
+    {
+      "birth": 1001217063503,
+      "death": 1024879419622,
+      "multiplicity": {
+        "prime_exponents": [
+          1,
+          12,
+          0
+        ]
+      }
+    },
+    {
+      "birth": 1005491254295,
+      "death": 1008616668776,
+      "multiplicity": {
+        "prime_exponents": [
+          0,
+          48,
+          0
+        ]
+      }
+    },
+    {
+      "birth": 1005491254295,
+      "death": 1015917063606,
+      "multiplicity": {
+        "prime_exponents": [
+          1,
+          32,
+          0
+        ]
+      }
+    }
+  ],
+  "candidate_count": 24,
+  "previous_candidate2": 23662356119,
+  "previous_failure": {
+    "kind": "lower_bound_cut",
+    "epsilon2": 23662356119,
+    "vertices": [
+      "C:1",
+      "C:2"
+    ],
+    "lower_entering": {
+      "prime_exponents": [
+        1,
+        4,
+        0
+      ]
+    },
+    "upper_leaving": 0,
+    "deficit": {
+      "prime_exponents": [
+        1,
+        4,
+        0
+      ]
+    },
+    "required_superflow": {
+      "prime_exponents": [
+        4,
+        10,
+        0
+      ]
+    },
+    "achieved_superflow": {
+      "prime_exponents": [
+        3,
+        6,
+        0
+      ]
+    }
+  },
+  "matches": [
+    {
+      "clean_index": 0,
+      "noisy_index": 0,
+      "multiplicity": {
+        "prime_exponents": [
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "clean_index": 1,
+      "noisy_index": 1,
+      "multiplicity": {
+        "prime_exponents": [
+          0,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "clean_index": 2,
+      "noisy_index": 2,
+      "multiplicity": {
+        "prime_exponents": [
+          1,
+          1,
+          0
+        ]
+      }
+    }
+  ],
+  "clean_diagonal": [
+    {
+      "prime_exponents": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "prime_exponents": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "prime_exponents": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "noisy_diagonal": [
+    {
+      "prime_exponents": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "prime_exponents": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "prime_exponents": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "prime_exponents": [
+        1,
+        12,
+        0
+      ]
+    },
+    {
+      "prime_exponents": [
+        0,
+        20,
+        0
+      ]
+    },
+    {
+      "prime_exponents": [
+        1,
+        12,
+        0
+      ]
+    },
+    {
+      "prime_exponents": [
+        0,
+        48,
+        0
+      ]
+    },
+    {
+      "prime_exponents": [
+        1,
+        32,
+        0
+      ]
+    }
+  ],
+  "circulation": {
+    "source_to_clean": [
+      {
+        "prime_exponents": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "prime_exponents": [
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "prime_exponents": [
+          1,
+          1,
+          0
+        ]
+      }
+    ],
+    "noisy_to_sink": [
+      {
+        "prime_exponents": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "prime_exponents": [
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "prime_exponents": [
+          1,
+          1,
+          0
+        ]
+      },
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sink_to_source": {
+      "prime_exponents": [
+        2,
+        5,
+        0
+      ]
+    }
+  },
+  "flow_statistics": {
+    "augmentations": 4,
+    "bfs_rounds": 1
+  },
+  "units": "distance2 / 2 original physical distance ticks",
+  "weights": "exact logarithmic capacities, no truncation"
+}

@@ -1,0 +1,9 @@
+id,points,eta,seed,stages,blocks,min_corank,max_corank,negative_bars,metric_rule
+circle-cycle-24,24,0,,13,3,0,1,0,regular cycle edge-graph shortest path
+circle-cycle-24-noise-eta-0.01-seed-101,24,0.01,101,277,33,0,1,0,weighted-graph
+sphere-mesh-42,42,0,,7,2,0,0,0,unit-edge mesh graph shortest path
+sphere-mesh-42-noise-eta-0.01-seed-101,42,0.01,101,862,87,0,18,0,weighted-graph
+torus-flat-4x8,32,0,,9,4,0,1,0,flat Euclidean triangular-lattice quotient
+torus-flat-4x8-noise-eta-0.01-seed-101,32,0.01,101,497,78,0,13,1,flat-quotient
+wedge-cycles-24-sphere-12,58,0,,59,6,0,2,0,wedge edge-graph shortest path
+wedge-cycles-24-sphere-12-noise-eta-0.01-seed-101,58,0.01,101,1654,84,0,5,0,metric-wedge

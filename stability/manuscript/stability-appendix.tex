@@ -1,0 +1,21 @@
+Let $\delta=\max_{u,v}|d_{\mathrm{clean}}(u,v)-d_{\mathrm{noisy}}(u,v)|$.
+Table~\ref{tab:ys-stability-checks} gives the exact distance calculations at $\eta=0.01$.
+All $48$ comparisons satisfy the same-vertex bound of \Cref{cor:qrank-weighted-gh}. Weighted bottleneck distances use the splittable-mass matching of \Cref{def:qrank-weighted-bottleneck}; the equality $d_E=d_B^{\mathrm{wt}}$ was observed in these samples and is not asserted in general.
+Both distances were minimised in physical scale. No optimal Gromov--Hausdorff or group-interleaving distance is claimed.
+
+\begin{table}[H]
+\centering\small
+\caption{Weighted stability checks for $\eta=0.01$, seed $101$. Ungrouped rows agree for all six probes. Here $d_E$ compares $r_Q^X,r_Q^Y$ and $d_B^{\mathrm{wt}}$ compares the weighted barcodes $\mu_Q^X,\mu_Q^Y$.}
+\label{tab:ys-stability-checks}
+\begin{tabular}{lrr}
+\hline
+Space and probes & $d_E=d_B^{\mathrm{wt}}$ (observed) & $\delta$\\
+\hline
+$S^1$ & 0.017661568784 & 0.025342915225\\
+$S^2$ & 0.017977869023 & 0.071729966032\\
+$T^2$: $C_2,C_3$ & 0.014181250815 & 0.041546787714\\
+$T^2$: $S_3,A_5,Q_8,D_4$ & 0.016323582295 & 0.041546787714\\
+$W$ & 0.023389623636 & 0.061028039026\\
+\hline
+\end{tabular}
+\end{table}

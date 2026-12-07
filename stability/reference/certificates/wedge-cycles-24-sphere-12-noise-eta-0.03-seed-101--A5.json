@@ -1,0 +1,382 @@
+{
+  "schema_version": 2,
+  "object": "weighted_mu_Q",
+  "prime_basis": [
+    2,
+    3,
+    5
+  ],
+  "distance2": 141044011250,
+  "clean_total": {
+    "prime_exponents": [
+      48,
+      24,
+      24
+    ]
+  },
+  "clean_bars": [
+    {
+      "birth": 500000000000,
+      "death": 4000000000000,
+      "multiplicity": {
+        "prime_exponents": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "birth": 750000000000,
+      "death": 4000000000000,
+      "multiplicity": {
+        "prime_exponents": [
+          46,
+          22,
+          22
+        ]
+      }
+    },
+    {
+      "birth": 750000000000,
+      "death": 6000000000000,
+      "multiplicity": {
+        "prime_exponents": [
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "noisy_bars": [
+    {
+      "birth": 531312279240,
+      "death": 4009543054863,
+      "multiplicity": {
+        "prime_exponents": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "birth": 820522005625,
+      "death": 4009543054863,
+      "multiplicity": {
+        "prime_exponents": [
+          46,
+          22,
+          22
+        ]
+      }
+    },
+    {
+      "birth": 820522005625,
+      "death": 6011424351442,
+      "multiplicity": {
+        "prime_exponents": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "birth": 975530592894,
+      "death": 976497746202,
+      "multiplicity": {
+        "prime_exponents": [
+          3343,
+          1661,
+          1661
+        ]
+      }
+    },
+    {
+      "birth": 997013908393,
+      "death": 1025975945681,
+      "multiplicity": {
+        "prime_exponents": [
+          3343,
+          1661,
+          1661
+        ]
+      }
+    },
+    {
+      "birth": 1005006086540,
+      "death": 1025975945681,
+      "multiplicity": {
+        "prime_exponents": [
+          206608,
+          103252,
+          103252
+        ]
+      }
+    },
+    {
+      "birth": 1005006086540,
+      "death": 1075642063946,
+      "multiplicity": {
+        "prime_exponents": [
+          3343,
+          1661,
+          1661
+        ]
+      }
+    },
+    {
+      "birth": 1019611632499,
+      "death": 1025975945681,
+      "multiplicity": {
+        "prime_exponents": [
+          12505760,
+          6252658,
+          6252658
+        ]
+      }
+    },
+    {
+      "birth": 1019611632499,
+      "death": 1048268116590,
+      "multiplicity": {
+        "prime_exponents": [
+          209951,
+          104913,
+          104913
+        ]
+      }
+    }
+  ],
+  "candidate_count": 27,
+  "previous_candidate2": 70635977406,
+  "previous_failure": {
+    "kind": "lower_bound_cut",
+    "epsilon2": 70635977406,
+    "vertices": [
+      "C:1",
+      "C:2"
+    ],
+    "lower_entering": {
+      "prime_exponents": [
+        47,
+        23,
+        23
+      ]
+    },
+    "upper_leaving": 0,
+    "deficit": {
+      "prime_exponents": [
+        47,
+        23,
+        23
+      ]
+    },
+    "required_superflow": {
+      "prime_exponents": [
+        96,
+        48,
+        48
+      ]
+    },
+    "achieved_superflow": {
+      "prime_exponents": [
+        49,
+        25,
+        25
+      ]
+    }
+  },
+  "matches": [
+    {
+      "clean_index": 0,
+      "noisy_index": 0,
+      "multiplicity": {
+        "prime_exponents": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "clean_index": 1,
+      "noisy_index": 1,
+      "multiplicity": {
+        "prime_exponents": [
+          46,
+          22,
+          22
+        ]
+      }
+    },
+    {
+      "clean_index": 2,
+      "noisy_index": 2,
+      "multiplicity": {
+        "prime_exponents": [
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "clean_diagonal": [
+    {
+      "prime_exponents": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "prime_exponents": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "prime_exponents": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "noisy_diagonal": [
+    {
+      "prime_exponents": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "prime_exponents": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "prime_exponents": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "prime_exponents": [
+        3343,
+        1661,
+        1661
+      ]
+    },
+    {
+      "prime_exponents": [
+        3343,
+        1661,
+        1661
+      ]
+    },
+    {
+      "prime_exponents": [
+        206608,
+        103252,
+        103252
+      ]
+    },
+    {
+      "prime_exponents": [
+        3343,
+        1661,
+        1661
+      ]
+    },
+    {
+      "prime_exponents": [
+        12505760,
+        6252658,
+        6252658
+      ]
+    },
+    {
+      "prime_exponents": [
+        209951,
+        104913,
+        104913
+      ]
+    }
+  ],
+  "circulation": {
+    "source_to_clean": [
+      {
+        "prime_exponents": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "prime_exponents": [
+          46,
+          22,
+          22
+        ]
+      },
+      {
+        "prime_exponents": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "noisy_to_sink": [
+      {
+        "prime_exponents": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "prime_exponents": [
+          46,
+          22,
+          22
+        ]
+      },
+      {
+        "prime_exponents": [
+          1,
+          1,
+          1
+        ]
+      },
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sink_to_source": {
+      "prime_exponents": [
+        48,
+        24,
+        24
+      ]
+    }
+  },
+  "flow_statistics": {
+    "augmentations": 4,
+    "bfs_rounds": 1
+  },
+  "units": "distance2 / 2 original physical distance ticks",
+  "weights": "exact logarithmic capacities, no truncation"
+}

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite this version and the accompanying preprint."
+title: "Notions of Rank for Persistent Homotopy: Code and Experimental Data"
+type: software
+version: "1.0.0"
+authors:
+  - given-names: Neha
+    family-names: Kanaginhal
+  - given-names: Yulin
+    family-names: Song
+  - given-names: Isaac
+    family-names: Ren
+  - given-names: Kamillo
+    family-names: Ferry
+  - given-names: Anthea
+    family-names: Monod

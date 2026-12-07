@@ -1,0 +1,92 @@
+{
+  "artifacts": {
+    "README.md": {
+      "sha256": "996be53e1b3d45b415b3bc3edfa172c38d9f0b27514dd310c7a1860f927f4d59",
+      "bytes": 542
+    },
+    "clean-presentation-tails.json": {
+      "sha256": "d0eaf578fbcaf4bc4148998a10c3569746d3412bdbee72a7a3e5756feebebec0",
+      "bytes": 6959
+    },
+    "corank-case-summary.csv": {
+      "sha256": "64406f897e639149c3be37566b7cb387aec4989604a2657ff81ac710f311e348",
+      "bytes": 704
+    },
+    "corank-data.json": {
+      "sha256": "9b89f2e6308d550d1662bda45b3bf383237122407b7a64b93b5c458e5d864edf",
+      "bytes": 64074
+    },
+    "corank-signed-bars.csv": {
+      "sha256": "4dfa49f3c9ac02cf04016cf2be4c789467b8e873c2b13e5b220e406d7d0fbb78",
+      "bytes": 3855
+    },
+    "filtration-geometry.json": {
+      "sha256": "139d1a71139250c5ad2797bc0edef017b2f4d16aa3cbc2eabec65e6aedeeaf1a",
+      "bytes": 3149780
+    },
+    "filtration-metrics.json": {
+      "sha256": "93f9f66042e8217b531ea38ee3f43ecb2f270bb8a427832a6f1489f918c2b331",
+      "bytes": 368617
+    },
+    "metric-inputs/README.md": {
+      "sha256": "e6da06ef1f9ffcd24d015d9d75277dcc07a61b499ee9096a5a1d23cd7242dbde",
+      "bytes": 253
+    },
+    "metric-inputs/inputs/README.md": {
+      "sha256": "dd89351bfb1dd3dd80752866137e9b7e18fb2321e7465ebf94204ee6181eb6b8",
+      "bytes": 267
+    },
+    "metric-inputs/inputs/circle-cycle-24-noise-eta-0.01-seed-101.json": {
+      "sha256": "67ff4fc2dd54be82fd64295f7cbab666fdca5300cea9789db09ec30bacc38950",
+      "bytes": 11673
+    },
+    "metric-inputs/inputs/circle-cycle-24.json": {
+      "sha256": "a9e7c2155f2bd702de78e0370cd1b6982d00b2b9e32d4ff95ebe8ab02d3426d0",
+      "bytes": 8042
+    },
+    "metric-inputs/inputs/sphere-mesh-42-noise-eta-0.01-seed-101.json": {
+      "sha256": "c58022f54857877c672c609c5d5427524cc7064bf3f78b2f6efb03fd31af93ae",
+      "bytes": 36246
+    },
+    "metric-inputs/inputs/sphere-mesh-42.json": {
+      "sha256": "770ac868bd4fef530e983d2ad62b49b546a09e9e25405d6c2e932385bcd5f9ef",
+      "bytes": 24459
+    },
+    "metric-inputs/inputs/torus-flat-4x8-noise-eta-0.01-seed-101.json": {
+      "sha256": "0a56be99efc826a8563cdd4001961f006526bda12319de5476ec88d6daeddfaf",
+      "bytes": 20930
+    },
+    "metric-inputs/inputs/torus-flat-4x8.json": {
+      "sha256": "566f9b25c0150b83fed677fe3f9cd78e04a4096eae8bea13fd7dbb72a36ffdcc",
+      "bytes": 14227
+    },
+    "metric-inputs/inputs/wedge-cycles-24-sphere-12-noise-eta-0.01-seed-101.json": {
+      "sha256": "f290f736ec4fde9e4acee754071d3141d8334b29060380fa36b3a86da1872ea9",
+      "bytes": 69994
+    },
+    "metric-inputs/inputs/wedge-cycles-24-sphere-12.json": {
+      "sha256": "cfd2e294c2430efaa395d854e88733ad788efbe0b5129ee0656e7df51f5874f2",
+      "bytes": 47681
+    },
+    "qrank-normalized-clean-bars.csv": {
+      "sha256": "450e789131bb937f63cf194b847ae5c99d2a80b8708aabd94157ce8af1ea483b",
+      "bytes": 19895
+    },
+    "qrank-normalized-clean.json": {
+      "sha256": "eb571257381690582c9731bc247dc9a4e05210d4d360891edc011d2404fba97b",
+      "bytes": 245752
+    },
+    "qrank-normalized-noise-bars.csv": {
+      "sha256": "b267622df5556749485b4b066bfb4b1b68f4cd9e3aee9b8954139779b9f1b4af",
+      "bytes": 26888
+    },
+    "qrank-normalized-noise.json": {
+      "sha256": "bcbdc4324b486014ee05fc311b4d0fa96545f1e7362087ffe2a0c16cc7c3328a",
+      "bytes": 432155
+    },
+    "reference-models.json": {
+      "sha256": "15acad35e5cd7401f4ed52b6910446b9b82232d0e9bc8249718ac397a1c9b798",
+      "bytes": 4715
+    }
+  }
+}
